@@ -1,0 +1,186 @@
+# 업데이트: 2026-12-28 13:16 KST
+# Version 1.0.0 · Release date 2026-12-28 · Preprint (computational; not peer reviewed; no wet-lab data)
+# This package reports a methodology synthesis of 13 audited preprints; their Version + Concept DOIs are in references below and in README.md §5.
+cff-version: 1.2.0
+message: "If you use this package or its corpus record, please cite it (Version 1.0.0, 2026-12-28) and the 13 audited preprints listed in references (exact Version and Concept DOIs are given in each reference's doi and url fields; Concept DOIs are also listed in the file footer comment)."
+type: software
+title: "Independent Computational Auditing of AI-Generated Biological Conjectures: A 13-Preprint Protocol, Failure-Mode Taxonomy, and Corpus"
+abstract: >-
+  Methodology preprint consolidating a complete re-verification of 13 Zenodo preprints covering 11 Claude Conjectures released 2026-12-26 to 2026-12-28. Across the corpus, 12 preprints used AlphaFold 3 and reported 43 jobs and 215 models (42 unique jobs and 210 unique models). The paper defines a six-step audit protocol (scoped prior-audit ledger; primary-record reproduction and identifier survival; template circularity audit; chain identity from output mmCIF; composition/hydropathy-matched shuffle and template-free self-falsification; disclosure and version control), a six-mode failure taxonomy with counts (9 deleted UniProt records in 4 preprints; 4 circular templates, 1 non-circular control, 3 template-informed controls, 4 without audit record; 1 corrected chain mis-assignment; 8 shuffle controls, 7 with persistent surface/pocket/contact geometry; 7 explicit + 1 borderline has_clash=0.0 vs <2.0 A contacts, minimum 0.32 A; 6 preprints with claim withdrawal among 23 self-falsification items in 11 preprints), and a reproducible data package. Computational; not peer reviewed; no wet-lab data; no new AF3 jobs; not a priority claim.
+authors:
+  - name: "Gilboda, Ph.D."
+    alias: gilboda1
+    orcid: "https://orcid.org/0009-0007-7658-6561"
+version: "1.0.0"
+date-released: 2026-12-28
+license: CC-BY-4.0
+keywords:
+  - "AI-generated conjectures"
+  - "computational audit"
+  - "AlphaFold 3"
+  - "template circularity"
+  - "chain identity"
+  - "negative controls"
+  - "self-falsification"
+  - "preprint reproducibility"
+  - "failure-mode taxonomy"
+  - "methodology"
+references:
+  - type: article
+    title: "AlphaFold 3 modelling of a closed, NADPH-bound ERFAD-ERp90 holo complex: a gated, cation-lined halide chamber and a buried Arg403 polar loop staple at Conjecture #292"
+    authors:
+      - name: "Gilboda, Ph.D."
+        alias: gilboda1
+        orcid: "https://orcid.org/0009-0007-7658-6561"
+    year: 2026
+    version: "1.3"
+    doi: "10.5281/zenodo.25646247"
+    url: "https://doi.org/10.5281/zenodo.25646246"
+    notes: "Version DOI 10.5281/zenodo.25646247; Concept DOI 10.5281/zenodo.25646246; released 2026-12-26; repo https://github.com/jacobach5025-blip/erfad-6bt-holo-audit"
+  - type: article
+    title: "Genetic Dissection of the 14q22.1 (TXNDC16–ERO1A) Locus for Human 6-Bromotryptophan: Conditional Regression, eQTL Colocalization, and Trans-Ancestry Design"
+    authors:
+      - name: "Gilboda, Ph.D."
+        alias: gilboda1
+        orcid: "https://orcid.org/0009-0007-7658-6561"
+    year: 2026
+    version: "1.0.0"
+    doi: "10.5281/zenodo.25647942"
+    url: "https://doi.org/10.5281/zenodo.25647941"
+    notes: "Version DOI 10.5281/zenodo.25647942; Concept DOI 10.5281/zenodo.25647941; released 2026-12-26; repo https://github.com/jacobach5025-blip/ero1a-txndc16-6bt-finemapping"
+  - type: article
+    title: "Structural and Evolutionary Dissection of the ERp90 (TXNDC16) 6-Bromotryptophan GWAS Variants: Folding/Stability Loss Converges on a Dosage Axis"
+    authors:
+      - name: "Gilboda, Ph.D."
+        alias: gilboda1
+        orcid: "https://orcid.org/0009-0007-7658-6561"
+    year: 2026
+    version: "1.3.0"
+    doi: "10.5281/zenodo.25652888"
+    url: "https://doi.org/10.5281/zenodo.25649770"
+    notes: "Version DOI 10.5281/zenodo.25652888; Concept DOI 10.5281/zenodo.25649770; released 2026-12-26; repo https://github.com/jacobach5025-blip/erp90-6bt-variant-mechanisms"
+  - type: article
+    title: "Haplotype–missense architecture of the SRL (sarcalumenin) long-form exon and a chimera trap in the 932-aa sequence: an independent, honest audit of Claude Conjecture #281"
+    authors:
+      - name: "Gilboda, Ph.D."
+        alias: gilboda1
+        orcid: "https://orcid.org/0009-0007-7658-6561"
+    year: 2026
+    version: "1.1.0"
+    doi: "10.5281/zenodo.25672992"
+    url: "https://doi.org/10.5281/zenodo.25672294"
+    notes: "Version DOI 10.5281/zenodo.25672992; Concept DOI 10.5281/zenodo.25672294; released 2026-12-27; repo https://github.com/jacobach5025-blip/srl-281-haplotype-audit"
+  - type: article
+    title: "An independent audit of Claude Conjecture #25 (LINC03112): a five-run, 25-model AlphaFold Server benchmark of the 42-aa micropeptide against SERCA2b/SERCA2a with a hydropathy-matched shuffle falsification test, a failed reproduction of the fish dhrsx-loss selection test, and a ledger of six prior audits"
+    authors:
+      - name: "Gilboda, Ph.D."
+        alias: gilboda1
+        orcid: "https://orcid.org/0009-0007-7658-6561"
+    year: 2026
+    version: "1.1.0"
+    doi: "10.5281/zenodo.25675323"
+    url: "https://doi.org/10.5281/zenodo.25674650"
+    notes: "Version DOI 10.5281/zenodo.25675323; Concept DOI 10.5281/zenodo.25674650; released 2026-12-27; repo https://github.com/jacobach5025-blip/linc03112-25-serca2-dhrsx-audit"
+  - type: article
+    title: "An independent computational audit of Claude Conjecture #306 (KARL-1): a four-run, 20-model AlphaFold Server benchmark of a 12-residue N-intein docked to the 130-residue C-intein, an Acinetobacter phage RNR insertion-site survey, and a scoped prior-audit ledger"
+    authors:
+      - name: "Gilboda, Ph.D."
+        alias: gilboda1
+        orcid: "https://orcid.org/0009-0007-7658-6561"
+    year: 2026
+    version: "1.0.0"
+    doi: "10.5281/zenodo.25675977"
+    url: "https://doi.org/10.5281/zenodo.25675976"
+    notes: "Version DOI 10.5281/zenodo.25675977; Concept DOI 10.5281/zenodo.25675976; released 2026-12-27; repo https://github.com/jacobach5025-blip/karl1-306-mini-intein-audit"
+  - type: article
+    title: "An independent computational audit of Claude Conjecture #170: a 10-model AlphaFold Server comparison of a native versus composition-matched shuffled C-terminal tag on the Aquimonas voraii jelly-roll 'socket' A0A1G6YD17, a three-genome cassette synteny, and a Phase 1 reproducibility audit"
+    authors:
+      - name: "Gilboda, Ph.D."
+        alias: gilboda1
+        orcid: "https://orcid.org/0009-0007-7658-6561"
+    year: 2026
+    version: "1.0.0"
+    doi: "10.5281/zenodo.25676541"
+    url: "https://doi.org/10.5281/zenodo.25676540"
+    notes: "Version DOI 10.5281/zenodo.25676541; Concept DOI 10.5281/zenodo.25676540; released 2026-12-27; repo https://github.com/jacobach5025-blip/socket170-jelly-roll-audit"
+  - type: article
+    title: "Template-free AlphaFold 3 test of a bacterial immunity-related GTPase candidate (Fsacc A0A1M7MKD6): a 10-model structure audit of Claude Conjecture #279, an AlphaFold DB template-circularity audit, and a scoped prior-audit ledger"
+    authors:
+      - name: "Gilboda, Ph.D."
+        alias: gilboda1
+        orcid: "https://orcid.org/0009-0007-7658-6561"
+    year: 2026
+    version: "1.0.0"
+    doi: "10.5281/zenodo.25677014"
+    url: "https://doi.org/10.5281/zenodo.25677013"
+    notes: "Version DOI 10.5281/zenodo.25677014; Concept DOI 10.5281/zenodo.25677013; released 2026-12-27; repo https://github.com/jacobach5025-blip/irg279-bacterial-irg-audit"
+  - type: article
+    title: "An independent computational audit of Claude Conjecture #269: beta/beta'-fused miniature RNA polymerase paired with an ECF sigma factor — five-locus synteny, promoter-motif specificity (4/4 vs 0/128), GenBank recovery of the paired sigma OGG51547.1, a five-model AlphaFold Server complex, a scrambled-sigma negative control, a five-body holoenzyme attempt and a monomer fold (20 AF3 models, 4 jobs)"
+    authors:
+      - name: "Gilboda, Ph.D."
+        alias: gilboda1
+        orcid: "https://orcid.org/0009-0007-7658-6561"
+    year: 2026
+    version: "1.1.0"
+    doi: "10.5281/zenodo.25678426"
+    url: "https://doi.org/10.5281/zenodo.25677121"
+    notes: "Version DOI 10.5281/zenodo.25678426; Concept DOI 10.5281/zenodo.25677121; released 2026-12-27; repo https://github.com/jacobach5025-blip/minirnap269-sigma-audit"
+  - type: article
+    title: "Template-free AlphaFold 3 audit of a deep-sea bacterial CIS histone H2A fusion (Claude Conjecture #270): AFDB template circularity, a 15-model AF3 test (monomer 106 aa, H2A-H2B complex and a composition-matched shuffled decoy), and a scoped prior-audit ledger"
+    authors:
+      - name: "Gilboda, Ph.D."
+        alias: gilboda1
+        orcid: "https://orcid.org/0009-0007-7658-6561"
+    year: 2026
+    version: "1.0.0"
+    doi: "10.5281/zenodo.25679399"
+    url: "https://doi.org/10.5281/zenodo.25679398"
+    notes: "Version DOI 10.5281/zenodo.25679399; Concept DOI 10.5281/zenodo.25679398; released 2026-12-27; repo https://github.com/jacobach5025-blip/cis270-bacterial-h2a-audit"
+  - type: article
+    title: "An independent computational audit of Claude Conjecture #145: a PPR-like × class III cyclase fusion protein — template-free 2W01 Cya2 fold similarity, PPR code pairs, and a two-job (10-model) AlphaFold 3 self-control with an 11-nt RNA"
+    authors:
+      - name: "Gilboda, Ph.D."
+        alias: gilboda1
+        orcid: "https://orcid.org/0009-0007-7658-6561"
+    year: 2026
+    version: "1.0.0"
+    doi: "10.5281/zenodo.25695859"
+    url: "https://doi.org/10.5281/zenodo.25695858"
+    notes: "Version DOI 10.5281/zenodo.25695859; Concept DOI 10.5281/zenodo.25695858; released 2026-12-27; repo https://github.com/jacobach5025-blip/ppr145-cyclase-audit"
+  - type: article
+    title: "An independent computational audit of Claude Conjecture #129 — IncP-1 plasmid repressor Upf31: operator / base-15 geometry, a three-job (15-model) AlphaFold 3 operator-versus-scrambled DNA test with a template-free control, and the distance to the catalytic DPPY loop"
+    authors:
+      - name: "Gilboda, Ph.D."
+        alias: gilboda1
+        orcid: "https://orcid.org/0009-0007-7658-6561"
+    year: 2026
+    version: "1.0.0"
+    doi: "10.5281/zenodo.25703264"
+    url: "https://doi.org/10.5281/zenodo.25703263"
+    notes: "Version DOI 10.5281/zenodo.25703264; Concept DOI 10.5281/zenodo.25703263; released 2026-12-28; repo https://github.com/jacobach5025-blip/upf31-129-audit"
+  - type: article
+    title: "An independent computational audit of Claude Conjecture #282 — a Cas12f-like phage protein with a degenerate RuvC and a fused GIY-YIG domain: a three-job (15-model) AlphaFold 3 guide-specific assembly test with a template-free control"
+    authors:
+      - name: "Gilboda, Ph.D."
+        alias: gilboda1
+        orcid: "https://orcid.org/0009-0007-7658-6561"
+    year: 2026
+    version: "1.0.0"
+    doi: "10.5281/zenodo.25703811"
+    url: "https://doi.org/10.5281/zenodo.25703810"
+    notes: "Version DOI 10.5281/zenodo.25703811; Concept DOI 10.5281/zenodo.25703810; released 2026-12-28; repo https://github.com/jacobach5025-blip/cas12f-giyyig-282-audit"
+# 업데이트: 2026-12-28 13:16 KST · v1.0.0 (2026-12-28) · Gilboda, Ph.D. · ORCID 0009-0007-7658-6561
+# 13 audited preprints — Version DOI / Concept DOI pairs:
+# [1] 292-P1: Version 10.5281/zenodo.25646247 / Concept 10.5281/zenodo.25646246
+# [2] 292-P2: Version 10.5281/zenodo.25647942 / Concept 10.5281/zenodo.25647941
+# [3] 292-P3: Version 10.5281/zenodo.25652888 / Concept 10.5281/zenodo.25649770
+# [4] 281: Version 10.5281/zenodo.25672992 / Concept 10.5281/zenodo.25672294
+# [5] 25: Version 10.5281/zenodo.25675323 / Concept 10.5281/zenodo.25674650
+# [6] 306: Version 10.5281/zenodo.25675977 / Concept 10.5281/zenodo.25675976
+# [7] 170: Version 10.5281/zenodo.25676541 / Concept 10.5281/zenodo.25676540
+# [8] 279: Version 10.5281/zenodo.25677014 / Concept 10.5281/zenodo.25677013
+# [9] 269: Version 10.5281/zenodo.25678426 / Concept 10.5281/zenodo.25677121
+# [10] 270: Version 10.5281/zenodo.25679399 / Concept 10.5281/zenodo.25679398
+# [11] 145: Version 10.5281/zenodo.25695859 / Concept 10.5281/zenodo.25695858
+# [12] 129: Version 10.5281/zenodo.25703264 / Concept 10.5281/zenodo.25703263
+# [13] 282: Version 10.5281/zenodo.25703811 / Concept 10.5281/zenodo.25703810

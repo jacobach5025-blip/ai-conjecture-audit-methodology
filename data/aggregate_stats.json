@@ -1,0 +1,173 @@
+{
+  "updated_kst": "2026-12-28 12:23 KST",
+  "counting_rules": {
+    "corpus": "Concept DOI 기준 13편 Zenodo Preprint (2026-12-26~12-28 공개, 스냅샷 2026-12-28 12:23 KST)",
+    "af3_jobs": "실행 완료된 AlphaFold Server job 수 (제출·미실행 입력 제외)",
+    "af3_models": "논문별 보고 실행 AF3 모델 수 합계 (job당 5모델)",
+    "af3_models_unique": "논문별 합계에서 중복 1 job(292-P3 WT 5모델 = 292-P1 J1)을 제외한 고유 모델 수",
+    "deleted_uniprot": "publish/*/MANUSCRIPT.md에서 UniProtKB Inactive/DELETED로 명시된 accession 수 (중복 제외)",
+    "has_clash_sub2A_explicit": "MANUSCRIPT.md가 has_clash=0.0과 <2.0 Å 중원자 접촉의 모순을 명시적으로 문서화한 편",
+    "has_clash_sub2A_borderline": "<2.0 Å 최소 중원자 거리는 표에 있으나 원문이 충돌 이상치로 명명하지 않은 편",
+    "shuffle_control_papers": "서열/구조 셔플·스크램블 음성 대조군을 실행한 편 (조성 일치, 소수성 일치, reversed spacer 포함)"
+  },
+  "corpus_count": 13,
+  "conjecture_count": 11,
+  "papers_with_af3": 12,
+  "papers_without_af3": 1,
+  "af3_jobs_sum": 43,
+  "af3_models_sum": 215,
+  "af3_jobs_unique": 42,
+  "af3_models_unique": 210,
+  "af3_models_by_paper": {
+    "292-P1": 20,
+    "292-P2": 0,
+    "292-P3": 20,
+    "281": 25,
+    "25": 25,
+    "306": 20,
+    "170": 10,
+    "279": 20,
+    "269": 20,
+    "270": 15,
+    "145": 10,
+    "129": 15,
+    "282": 15
+  },
+  "af3_jobs_by_paper": {
+    "292-P1": 4,
+    "292-P2": 0,
+    "292-P3": 4,
+    "281": 5,
+    "25": 5,
+    "306": 4,
+    "170": 2,
+    "279": 4,
+    "269": 4,
+    "270": 3,
+    "145": 2,
+    "129": 3,
+    "282": 3
+  },
+  "template_free_full_papers": [
+    "279",
+    "270"
+  ],
+  "template_free_partial_papers": [
+    "129",
+    "282"
+  ],
+  "template_on_only_papers": [
+    "292-P1",
+    "292-P3",
+    "281",
+    "25",
+    "306",
+    "170",
+    "269",
+    "145"
+  ],
+  "shuffle_control_papers": [
+    "25",
+    "306",
+    "170",
+    "269",
+    "270",
+    "145",
+    "129",
+    "282"
+  ],
+  "composition_matched_papers": [
+    "25",
+    "306",
+    "170",
+    "269",
+    "270",
+    "145",
+    "129"
+  ],
+  "hydropathy_matched_papers": [
+    "25"
+  ],
+  "reversed_spacer_papers": [
+    "282"
+  ],
+  "deleted_uniprot_total": 9,
+  "deleted_uniprot_papers": [
+    "170",
+    "269",
+    "270",
+    "145"
+  ],
+  "deleted_uniprot_accessions": [
+    "A0A0Q9L7W7",
+    "A0A1F6CQV8",
+    "A0A1I2WKQ9",
+    "A0A357KMR9",
+    "A0A7C5G353",
+    "A0A7G9Z1B8",
+    "A0A7W1BZL2",
+    "A0A8B3S473",
+    "D9PLQ0"
+  ],
+  "has_clash_sub2A_explicit_papers": [
+    "281",
+    "25",
+    "269",
+    "270",
+    "145",
+    "129",
+    "282"
+  ],
+  "has_clash_sub2A_borderline_papers": [
+    "170"
+  ],
+  "self_falsification_papers": [
+    "292-P1",
+    "292-P3",
+    "281",
+    "25",
+    "170",
+    "279",
+    "269",
+    "270",
+    "145",
+    "129",
+    "282"
+  ],
+  "self_falsification_items_total": 23,
+  "claim_withdrawal_papers": [
+    "292-P1",
+    "292-P3",
+    "281",
+    "25",
+    "170",
+    "145"
+  ],
+  "papers_with_unsubmitted_inputs": [
+    "281",
+    "292-P1",
+    "292-P3",
+    "170",
+    "145",
+    "129",
+    "282"
+  ],
+  "prior_audit_zero_papers": [
+    "306",
+    "170",
+    "279",
+    "269",
+    "270",
+    "145",
+    "129",
+    "282"
+  ],
+  "prior_audit_six_team_papers": [
+    "281",
+    "25"
+  ],
+  "verified_numbers_json_papers_count": 12,
+  "verified_numbers_json_missing": [
+    "281"
+  ]
+}

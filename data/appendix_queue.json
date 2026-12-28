@@ -1,0 +1,47 @@
+{
+  "note": "Appendix A future queue — excluded from all 13-paper totals (43 jobs / 215 models, 9 deleted UniProt, 7 explicit has_clash contradictions, 8 shuffle controls, 6 claim-withdrawal papers).",
+  "candidates": [
+    {
+      "id": "#202",
+      "topic": "phage tRNA insertion PD-(D/E)XK nuclease (125 aa YP_009788421.1 / A0A288TXW0)",
+      "status": "Phase 1 complete (2026-12-28 12:11 KST); 0 teams; no AFDB model (circularity 0)",
+      "af3_status": "10 inputs prepared, not submitted",
+      "note": "14th-paper first-in-queue candidate; tRNA 73 nt, insert 463 nt, 2OST control; informativeness 4.5/5"
+    },
+    {
+      "id": "#137",
+      "topic": "Asgard (Heimdallarchaeaceae) TPR repeat + 22-aa peptide",
+      "status": "Phase 1 complete (2026-12-27 14:52 KST); original accessions absent, 39 pairs reconstructed from 50 genomes",
+      "af3_status": "1 job, 5 models executed: ipTM 0.24-0.25, 22-aa pLDDT 24.8-28.7 (negative)",
+      "note": "no preprint"
+    },
+    {
+      "id": "#320",
+      "topic": "64-aa small protein + guide RNA primer",
+      "status": "Phase 1 complete (2026-12-27 16:26 KST); guide/PAM and residue 7 coordinates not reproduced (not public)",
+      "af3_status": "1 job, 5 models executed (2026-12-28 11:40): ipTM 0.15, pTM 0.36 (negative)",
+      "note": "UniProt A0A1W9S82 Inactive/DELETED; conditional on non-public guide/PAM"
+    },
+    {
+      "id": "#217",
+      "topic": "land-plant PF14476 x bacterial SLATT",
+      "status": "Phase 1 complete (2026-12-27 15:14 KST); AFDB template non-circular; SLATT_4 TM 0.62-0.68 vs BAR control 0.62-0.63 (helix-bundle level)",
+      "af3_status": "5 inputs prepared, not submitted",
+      "note": "informativeness 2.5/5; original 14/14,287 list not public"
+    },
+    {
+      "id": "#315",
+      "topic": "bacterial XPB + p52-like protein",
+      "status": "Phase 1 complete (2026-12-27 12:55 KST); original reports negative results in 3 co-folding tools",
+      "af3_status": "2 inputs prepared, not submitted",
+      "note": "low AF3 value; Phase 1 alone is thin for a preprint"
+    },
+    {
+      "id": "#234",
+      "topic": "two-arm zinc-finger nuclease (DUF4379-Vsr-DUF4379)",
+      "status": "Phase 1 complete (2026-12-28 06:08 KST); original predicted half-site sequence not public",
+      "af3_status": "7 inputs prepared, not submitted",
+      "note": "informativeness 3/5; synthetic surrogate DNA cannot test sequence specificity"
+    }
+  ]
+}

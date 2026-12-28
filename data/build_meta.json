@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0",
+  "release_date": "2026-12-28",
+  "author": "Gilboda, Ph.D.",
+  "orcid": "0009-0007-7658-6561",
+  "built_kst": "2026-12-28 13:16 KST",
+  "source_snapshot_kst": "2026-12-28 12:23 KST",
+  "source_dir": "research/methodology-paper-13/",
+  "data_files": {
+    "corpus_13_inventory.csv": {
+      "sha256": "648fda0d2eab9df133463c5cac4ee343ab50dfb771005bbb1bf653fcc4183290",
+      "bytes": 25530
+    },
+    "corpus_13_inventory.json": {
+      "sha256": "9ad9589440e1321636c97f0b16199995f049456426654373b4c0868e202ba8aa",
+      "bytes": 42077
+    },
+    "aggregate_stats.json": {
+      "sha256": "d1524ea0f29b6a3c91448ef16a520f620ed896fcd1e7d4822017db150db3b438",
+      "bytes": 3479
+    }
+  }
+}

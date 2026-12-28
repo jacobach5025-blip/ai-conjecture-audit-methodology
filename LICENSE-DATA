@@ -1,0 +1,32 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0) — Data record
+
+SPDX-License-Identifier: CC-BY-4.0
+https://creativecommons.org/licenses/by/4.0/
+
+Copyright (c) 2026 Gilboda, Ph.D. (ORCID 0009-0007-7658-6561)
+Version 1.0.0 · 2026-12-28 · 업데이트: 2026-12-28 13:16 KST
+
+This licence applies to the derived data record in this package:
+  data/corpus_13_inventory.csv, data/corpus_13_inventory.json,
+  data/aggregate_stats.json, data/derived_metrics.json,
+  data/appendix_queue.json, data/build_meta.json,
+  tables/*.csv and tables/*.md.
+
+The three source files copied from research/methodology-paper-13/
+(corpus_13_inventory.csv, corpus_13_inventory.json, aggregate_stats.json) are
+byte-identical copies; their SHA-256 hashes are recorded in
+data/build_meta.json.
+
+Exclusions / third-party material:
+  • The 13 audited preprints [1]-[13] remain under their own licences and are
+    not relicensed here.
+  • AF3-derived summary numbers remain subject to the AlphaFold Server Output
+    Terms of Use (https://alphafoldserver.com/output-terms). No raw AF3
+    output coordinates, full-data JSON, PAE matrices or MSAs are included.
+  • UniProt/UniParc, GenBank/RefSeq, PDB, AlphaFold DB and Pfam records remain
+    subject to their providers' terms.
+
+You are free to share and adapt the data record for any purpose, including
+commercially, under the CC BY 4.0 terms: Attribution, with a link to the
+licence and an indication of changes, and no additional restrictions. No
+warranties are given. Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode

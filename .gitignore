@@ -1,0 +1,11 @@
+# Python / OS / caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# temporary
+*.tmp
+~$*
+*.log

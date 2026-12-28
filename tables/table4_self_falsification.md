@@ -1,0 +1,8 @@
+| Paper | Withdrawn / downgraded claim | Evidence | Surviving claim |
+|---|---|---|---|
+| 292-P1 | Arg403 relay axis / NADPH gate-opening / NPB 6-mer surface patch | Arg403 SASA 0.0 Å², 5 candidate H-bonds, 3 breaks; gate J2 3.93-4.71 Å vs J3 4.30-4.48 Å; MSA conservation 42.6% vs 94.6% | Sealed chamber (0/200), ERp90 scaffold, buried polar loop staple |
+| 292-P3 | 3.7x effect-size paradox (dominant-negative / co-ERAD requirement) | GTEx v10 whole-blood beta -0.184 vs INTERVAL -0.645 -> obs/pred 0.68 (z +1.25); tissue d50 models obs/pred 0.56-1.26 | Ratio 3.71, A180G-T186P independence (r² 0.00010), Trx2 core bridge, M1 (folding/stability) |
+| #281 | 75-aa deletion = structural domain loss / 294S, 296A = functional missense / '6 teams said nothing' | pLDDT 33.63, 100% <50; phyloP 6.7th / 3.1st percentile; Thale SRL_932.fasta chimera | 4-C deletion haplotype 99.84% cis; 296A a separable recombinant class (9.75% 5-C); 3D complex negative (ipTM 0.15-0.23) |
+| #25 | Sequence-specific confidence separation | Hydropathy-matched shuffle #2 ipTM 0.35/0.33/0.33, same groove 4/5; paired +0.056 ipTM | Separation vs composition-matched shuffle #1; D37-K328 5/5 (original, salt bridge 3/5); fish dhrsx replication failure reported |
+| #170 | AF3 pocket-location specificity | SHF occupies the same pocket with 51.6-71.0% overlap, Jaccard 0.444-0.808 | Weak NAT preference (ipTM +0.052, pLDDT +5.69, 5/5); 3-gene cassette; 4/6 deleted UniProt recovered |
+| #145 | PPR-code sequence specificity / 'shuffle reverses RNA pair ipTM' | Shuffle binds the same PPR concave face; designed RNA register k=+1; code H-bonds 2-6 | 2W01 fold similarity (non-circular); ATP/Mg catalytic position 10/10; designed RNA interface slightly higher 5/5 |
